@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Kadha — Wedding Photography &amp; Films · Kannur, Kerala</title>
+  <meta name="description" content="Kadha is a wedding photography and cinematography studio from Kannur, Kerala. Candid photographs and cinematic wedding films that tell your story." />
+  <meta name="theme-color" content="#16110e" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading" data-page="home">
+<script>try{if(sessionStorage.getItem("kadha-seen"))document.body.classList.add("no-loader","is-entering")}catch(e){}</script>
+
+  <!-- Loader (first visit) -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__word"><span>K</span><span>a</span><span>d</span><span>h</span><span>a</span></div>
+    <div class="loader__line"><i></i></div>
+    <p class="loader__sub">Wedding Stories · Kannur</p>
+  </div>
+  <!-- Page transition curtain -->
+  <div class="curtain" aria-hidden="true"><span class="curtain__logo">Kadha</span></div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="logo" aria-label="Kadha home">Kadha<span class="logo__dot"></span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a href="contact.html" class="btn btn--small btn--gold magnetic nav__cta"><span>Book a date</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links">
+      <a href="index.html" aria-current="page"><small>01</small>Home</a>
+      <a href="about.html"><small>02</small>About</a>
+      <a href="services.html"><small>03</small>Services</a>
+      <a href="portfolio.html"><small>04</small>Portfolio</a>
+      <a href="contact.html"><small>05</small>Contact</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="tel:+919400022883">+91 94000 22883</a>
+      <a href="mailto:kadhaweddingco@gmail.com">kadhaweddingco@gmail.com</a>
+      <p>Kannur, Kerala</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero__slides">
+        <div class="hero__slide is-active"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=70&auto=format&fit=crop" alt="Couple on their wedding day" /></div>
+        <div class="hero__slide"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1600&q=70&auto=format&fit=crop" alt="Bride and groom" /></div>
+        <div class="hero__slide"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=70&auto=format&fit=crop" alt="Wedding celebration" /></div>
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="eyebrow hero-in" style="--d:.1s">Wedding Photography &amp; Films · Kannur</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Every love</span></span>
+          <span class="line"><span>has a <em>kadha.</em></span></span>
+        </h1>
+        <p class="hero__text hero-in" style="--d:.45s">We tell yours — honestly, beautifully, one frame at a time.</p>
+        <div class="hero__cta hero-in" style="--d:.6s">
+          <a href="portfolio.html" class="btn btn--gold magnetic ripple"><span>See our stories</span></a>
+          <a href="contact.html" class="btn btn--ghost magnetic ripple"><span>Check your date</span></a>
+        </div>
+      </div>
+      <div class="hero__dots" aria-label="Slides">
+        <button class="is-active" aria-label="Slide 1"><i></i></button><button aria-label="Slide 2"><i></i></button><button aria-label="Slide 3"><i></i></button>
+      </div>
+      <a href="#intro" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee__track">
+      <span>Weddings</span><b>✦</b><span>Pre-Wedding</span><b>✦</b><span>Engagements</span><b>✦</b><span>Save the Date</span><b>✦</b><span>Cinematic Films</span><b>✦</b><span>Haldi &amp; Mehendi</span><b>✦</b><span>Aerial</span><b>✦</b>
+      <span>Weddings</span><b>✦</b><span>Pre-Wedding</span><b>✦</b><span>Engagements</span><b>✦</b><span>Save the Date</span><b>✦</b><span>Cinematic Films</span><b>✦</b><span>Haldi &amp; Mehendi</span><b>✦</b><span>Aerial</span><b>✦</b>
+    </div></div>
+
+    <!-- Welcome: one sentence lights up word by word, then photos rise through it (random every visit) -->
+    <section class="words" id="intro"
+      data-images="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=70&auto=format&fit=crop">
+      <div class="words__stage">
+        <div class="words__photos" aria-hidden="true"></div>
+        <p class="words__text">Kadha means <em>story</em> — and yours deserves to be told well. We are a small team of photographers and filmmakers from Kannur. We stay close, stay invisible, and capture the moments you'll want to relive for a lifetime.</p>
+      </div>
+    </section>
+
+    <section class="services section section--dark">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow reveal">What we do</p>
+          <h2 class="h2 reveal" data-delay="1">Crafted for every <em>chapter</em></h2>
+        </div>
+        <a href="services.html" class="arrow-link arrow-link--light reveal" data-delay="2"><span>All services</span><i>→</i></a>
+      </div>
+      <div class="services__grid">
+        <a href="services.html" class="card reveal tilt" data-delay="0"><span class="card__num">01</span><svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="14" width="36" height="26" rx="4"/><circle cx="24" cy="27" r="8"/><path d="M17 14l3-5h8l3 5"/></svg><h3>Wedding Photography</h3><p>Candid and traditional coverage of the full day — from getting ready to the final send-off.</p><span class="card__arrow">→</span></a>
+        <a href="services.html" class="card reveal tilt" data-delay="1"><span class="card__num">02</span><svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="13" width="28" height="22" rx="3"/><path d="M33 21l10-6v18l-10-6"/></svg><h3>Cinematic Films</h3><p>Teasers, highlight films and full-length documentaries, edited like a movie about you.</p><span class="card__arrow">→</span></a>
+        <a href="services.html" class="card reveal tilt" data-delay="2"><span class="card__num">03</span><svg class="card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 41s-15-8.5-15-20a8 8 0 0115-4 8 8 0 0115 4c0 11.5-15 20-15 20z"/></svg><h3>Pre-Wedding Shoots</h3><p>Beaches of Kannur, Wayanad hills, or your favourite café — a story before the story.</p><span class="card__arrow">→</span></a>
+      </div>
+    </section>
+
+    <!-- Recent stories: text shatters into squares, photo mosaic assembles on scroll -->
+    <section class="mosaic" id="stories" aria-labelledby="mosaic-title"
+      data-images="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=70&auto=format&fit=crop,https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=800&q=70&auto=format&fit=crop">
+      <div class="mosaic__stage">
+        <canvas class="mosaic__canvas" aria-hidden="true"></canvas>
+        <h2 class="sr-only" id="mosaic-title">Recent stories</h2>
+        <div class="mosaic__intro">
+          <p class="eyebrow">Featured work</p>
+        </div>
+        <p class="mosaic__tag">Love stories from Kannur &amp; beyond</p>
+        <div class="mosaic__hint" aria-hidden="true"><span></span>Scroll</div>
+        <div class="mosaic__end">
+          <p class="eyebrow">Recent stories</p>
+          <p class="mosaic__names">Every wedding is a new chapter, written in stolen glances, loud laughter and happy tears.</p>
+          <a href="portfolio.html" class="btn btn--light magnetic ripple"><span>See all stories</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials: cards fly up through 3D space past the heading -->
+    <section class="fly" aria-label="Testimonials">
+      <div class="fly__stage">
+        <div class="fly__head">
+          <h2 class="fly__title">What our couples say<br />about their <em>kadha</em></h2>
+          <p class="fly__sub">Kind words from the families who let us into their biggest day.</p>
+        </div>
+        <div class="fly__cards">
+          <blockquote class="tcard"><span class="tcard__img"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500&q=70&auto=format&fit=crop" alt="" loading="lazy" /></span><span class="tcard__stars" aria-label="5 stars">★★★★★</span><p>They felt like family by the end of the day. Every time we watch the film, we cry all over again.</p><footer><b>Anjali &amp; Rahul</b><span>Married in Kannur</span></footer></blockquote>
+          <blockquote class="tcard"><span class="tcard__stars" aria-label="5 stars">★★★★★</span><p>We never noticed the camera, yet they caught every glance. Our parents love the album more than we do!</p><footer><b>Fathima &amp; Ameen</b><span>Married in Thalassery</span></footer></blockquote>
+          <blockquote class="tcard"><span class="tcard__img"><img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=500&q=70&auto=format&fit=crop" alt="" loading="lazy" /></span><span class="tcard__stars" aria-label="5 stars">★★★★★</span><p>Calm, kind and incredibly talented. The pre-wedding shoot at the beach was pure magic.</p><footer><b>Maria &amp; Joel</b><span>Married in Iritty</span></footer></blockquote>
+          <blockquote class="tcard"><span class="tcard__stars" aria-label="5 stars">★★★★★</span><p>They planned every location around the light. Our save-the-date reel went everywhere in the family groups.</p><footer><b>Nila &amp; Arjun</b><span>Pre-wedding in Wayanad</span></footer></blockquote>
+          <blockquote class="tcard"><span class="tcard__img"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=500&q=70&auto=format&fit=crop" alt="" loading="lazy" /></span><span class="tcard__stars" aria-label="5 stars">★★★★★</span><p>From the early-morning muhurtham to the last dance, they never missed a moment. The album is a treasure.</p><footer><b>Sneha &amp; Vishnu</b><span>Married in Parassinikadavu</span></footer></blockquote>
+          <blockquote class="tcard"><span class="tcard__stars" aria-label="5 stars">★★★★★</span><p>Relaxed, fun and so professional. They made two very camera-shy people feel like film stars.</p><footer><b>Ayesha &amp; Farhan</b><span>Engaged in Thalassery</span></footer></blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__cta">
+      <p class="eyebrow reveal">Now booking weddings</p>
+      <h2 class="foot__title reveal" data-delay="1">Let's tell your <em>kadha.</em></h2>
+      <div class="foot__actions reveal" data-delay="2">
+        <a href="contact.html" class="btn btn--gold magnetic ripple"><span>Check your date</span></a>
+        <a href="https://wa.me/919400022883" target="_blank" rel="noopener" class="btn btn--line magnetic ripple"><span>WhatsApp us</span></a>
+      </div>
+    </div>
+
+    <div class="foot__grid">
+      <div class="foot__col foot__brand reveal">
+        <a href="index.html" class="logo">Kadha<span class="logo__dot"></span></a>
+        <p>Wedding photography &amp; videography from Kannur, Kerala — for couples everywhere.</p>
+      </div>
+      <nav class="foot__col reveal" data-delay="1" aria-label="Footer">
+        <h3>Explore</h3>
+        <a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a>
+      </nav>
+      <div class="foot__col reveal" data-delay="2">
+        <h3>Say hello</h3>
+        <a href="tel:+919400022883">+91 94000 22883</a>
+        <a href="https://wa.me/919400022883" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:kadhaweddingco@gmail.com">kadhaweddingco@gmail.com</a>
+        <p>Kannur, Kerala</p>
+      </div>
+      <div class="foot__col reveal" data-delay="3">
+        <h3>Follow</h3>
+        <a class="foot__social" href="https://www.instagram.com/kadhaweddingco/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@kadhaweddingco</span></a>
+        <a class="foot__social" href="https://www.facebook.com/profile.php?id=61597108412152" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg><span>Facebook</span></a>
+      </div>
+    </div>
+
+    <div class="foot__word reveal" aria-hidden="true"><span>K</span><span>a</span><span>d</span><span>h</span><span>a</span></div>
+
+    <div class="foot__bar">
+      <p>© <span id="year">2026</span> Kadha Wedding Co. · Made with love in Kannur</p>
+      <button class="foot__top" type="button" data-top>Back to top <i>↑</i></button>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/919400022883" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 36 36" class="to-top__ring"><circle cx="18" cy="18" r="16"/></svg>
+    <span>↑</span>
+  </button>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
